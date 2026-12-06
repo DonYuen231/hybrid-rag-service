@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+*.egg-info/
+dist/
+build/
+.vscode/
+
+# Private notes and files with personal info. Never committed.
+private/
+*.private.md
+CLAUDE.local.md
